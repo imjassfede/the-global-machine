@@ -1,0 +1,40 @@
+# Core
+python-dotenv
+pandas
+numpy
+
+# Web scraping & parsing
+feedparser
+beautifulsoup4
+requests
+
+# LLM + AI
+openai
+langchain
+tiktoken
+sentence-transformers
+chromadb
+
+# Classificazione e clustering
+scikit-learn
+umap-learn
+
+# Streamlit app
+streamlit
+streamlit-tags
+
+# Telegram bot (optional)
+python-telegram-bot==20.0
+
+# Visualizzazione
+plotly
+altair
+
+# Notebook & app Jupyter
+jupyterlab
+voila
+matplotlib
+
+# Support files
+pyyaml
+markdown

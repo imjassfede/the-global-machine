@@ -1,0 +1,55 @@
+# 🧭 ARCHITECTURE — The Global Machine
+
+_The Global Machine_ is structured as a **modular virtual lab** for geopolitical intelligence, designed to ingest, process, and deliver insights through open-source tools and AI pipelines.
+
+---
+
+## 🧱 SYSTEM OVERVIEW
+
+### Core Pillars
+1. **DATA** – public sources: RSS feeds, APIs, reports, datasets  
+2. **INTELLIGENCE** – summarization, classification, scenario building via LLMs  
+3. **INTERACTION** – user interface via Streamlit, bot access, notebooks, dashboards
+
+---
+
+## 🧩 MODULES & FLOW
+
+```plaintext
+          +-----------------------------+
+          |     Public News Feeds      |
+          | (RSS, APIs, Web Scraping)  |
+          +-------------+--------------+
+                        |
+                        v
+        +---------------+---------------+
+        | AI Summarizer & Classifier    |  <- GPT / LangChain / Ontology
+        +---------------+---------------+
+                        |
+       +----------------+----------------+
+       |    Processed News Dataset       |  <- Stored locally or in ChromaDB
+       +----------------+----------------+
+                        |
+                        v
+         +--------------+--------------+
+         | Streamlit App — Global Pulse |
+         |  - Filters by region/topic   |
+         |  - Visualization & tagging   |
+         +--------------+--------------+
+
+                        |
+                        +----------------------+
+                        |                      |
+                        v                      v
+     +------------------------+   +------------------------------+
+     | Scenario Builder (GPT) |   |  Insight Bot (Telegram/Web) |
+     |  - Event ➜ multi-step  |   |  - Daily insight feed        |
+     |    consequence logic   |   |  - Explain this event        |
+     +------------------------+   +------------------------------+
+
+                        |
+                        v
+     +----------------------------------------+
+     | Open Intelligence Core (Datasets +     |
+     | Notebooks + Ontology + Glossary)       |
+     +----------------------------------------+

@@ -1,73 +1,120 @@
-# 🌐 The Global Machine
+============================================================
+                THE GLOBAL MACHINE - README
+============================================================
 
-**A Collaborative AI-Powered Intelligence Lab for Geopolitics and Strategic Foresight**  
-Explore. Understand. Anticipate.
+An AI-powered Geopolitical Intelligence Lab  
+Open-source, collaborative, and future-oriented.
 
----
+------------------------------------------------------------
+🎯 VISION
+------------------------------------------------------------
 
-## 🎯 Mission
+The Global Machine is a digital lab that blends
+geopolitics, artificial intelligence, and public data to:
 
-_The Global Machine_ is an open, virtual lab designed to make **geopolitical intelligence** accessible, interpretable and actionable through the use of **artificial intelligence**, **public datasets**, and **open-source tools**.
+- Explore global events  
+- Anticipate future scenarios  
+- Build shared, strategic knowledge
 
-We aim to foster **collaboration, critical thinking and knowledge sharing** across domains—blending AI, geopolitics, and data science to decode complexity and anticipate future trends.
+Designed for analysts, journalists, researchers, policy thinkers,
+and globally curious minds.
 
----
+------------------------------------------------------------
+🔧 WHAT IT DOES
+------------------------------------------------------------
 
-## 🧠 What It Offers
+[1] GLOBAL PULSE — AI News Feed  
+- Automated news crawling (via Crawlee)  
+- GPT-4 summarization (bullet-point format)  
+- Classification by region and topic  
+- Streamlit-based filterable UI
 
-### 🌍 1. Global Pulse — AI-Powered News Feed
-- Aggregation of global news from curated sources (RSS, APIs)
-- GPT-based summarization in bullet-point format
-- Classification by:
-  - 🌐 Region (Europe, MENA, Asia-Pacific, Americas...)
-  - 📌 Theme (AI Policy, Climate Security, Geoeconomics, Authoritarianism...)
+[2] FUTURESCOPE — Scenario Generator  
+- Input real-world events → Multi-layer GPT forecasts  
+- "What if" simulator for education and strategy  
+- Save, export, or share custom-built scenarios
 
-➡️ Filterable UI (Streamlit) for real-time exploration
+[3] OPEN INTELLIGENCE CORE  
+- Curated public datasets  
+- Geopolitical ontology (ontology.json)  
+- Collaborative notebooks for exploration & insight
 
----
+------------------------------------------------------------
+⚙️ TECH STACK
+------------------------------------------------------------
 
-### 🔮 2. Futurescope — Scenario Builder
-- Select an event → AI generates short/mid/long-term geopolitical consequences
-- Scenario editing + sharing
-- “What if?” playground for education and forecasting
+>>> Artificial Intelligence  
+- OpenAI GPT-4  
+- LangChain  
+- Sentence Transformers  
+- ChromaDB
 
----
+>>> Web Scraping  
+- Crawlee (Node.js)  
+- Playwright  
+- JSON output pipeline
 
-### 📊 3. Open Intelligence Core
-- Curated public datasets (CSV, JSON, GeoJSON)
-- Ontology of geopolitical topics + AI classifiers
-- Collaborative Jupyter Notebooks for analysis and insight generation
+>>> Data Analysis & Classification  
+- Pandas / NumPy  
+- Scikit-learn  
+- UMAP
 
----
+>>> UI & Visualization  
+- Streamlit  
+- streamlit-tags  
+- Plotly / Altair
 
-### 🤖 4. WorldWhisper — Daily Insight Bot
-- Telegram or web-based bot sending:
-  - 🌎 Key Event of the Day + GPT insight
-  - 📈 Weekly trend brief
-  - 🔍 "Explain this" on request
+>>> Storage & Notebooks  
+- JSON / CSV  
+- Ontology.json  
+- Jupyter + Voila
 
----
+>>> Deployment  
+- Streamlit Cloud  
+- GitHub Codespaces  
+- Netlify / Vercel  
+- www.theglobalmachine.com
 
-### 🤝 5. The Lab — Collaborative Ecosystem
-- GitHub Discussions & Wiki
-- Monthly open calls for co-design & analysis
-- Public roadmaps, glossaries and contributor guidelines
-- Space for researchers, students, journalists and policy thinkers
+------------------------------------------------------------
+🚀 QUICKSTART
+------------------------------------------------------------
 
----
+[1] Run the web crawler (Node.js + Crawlee):
+> cd crawlers  
+> npm install  
+> node main.js
 
-## 🧰 Tech Stack
+[2] Install Python dependencies:
+> pip install -r requirements.txt
 
-- Python · OpenAI API · Streamlit · LangChain · FastAPI  
-- Feedparser · BeautifulSoup · ChromaDB  
-- Jupyter · Hugging Face Transformers · Voila
+[3] Launch the Streamlit app:
+> streamlit run streamlit_app/app.py
 
----
+------------------------------------------------------------
+📁 PROJECT STRUCTURE
+------------------------------------------------------------
 
-## 🚀 Getting Started
+the-global-machine/
+├── crawlers/             # Crawlee scraper logic  
+├── src/feeds/            # GPT summarization + classification  
+├── streamlit_app/        # Interactive news & scenario interface  
+├── datasets/             # Public & processed datasets  
+├── notebooks/            # Jupyter notebooks for exploration  
+├── output/               # Generated scenarios, reports  
+├── requirements.txt  
+├── ARCHITECTURE.md  
+└── README.txt
 
-```bash
-git clone https://github.com/imjassfede/the-global-machine.git
-cd the-global-machine
-pip install -r requirements.txt
-streamlit run streamlit_app/app.py
+------------------------------------------------------------
+👩🏻‍💻 CREATOR
+------------------------------------------------------------
+
+Jasmin Fedele  
+AI Strategist · Geopolitical Thinker  
+LinkedIn: https://www.linkedin.com/in/jasmin-fedele
+
+------------------------------------------------------------
+📖 LICENSE
+------------------------------------------------------------
+
+MIT License — Free for educational, civic, and creative use.

@@ -39,6 +39,18 @@ and globally curious minds.
 - Geopolitical ontology (ontology.json)  
 - Collaborative notebooks for exploration & insight
 
+[4] WORLDWHISPER — AI Insight Bot  
+- Telegram or web-based bot  
+- Daily digest of key geopolitical events  
+- Explainable prompts ("What does this mean?")  
+- Weekly trend summaries delivered interactively
+
+[5] THE LAB — Contributor Ecosystem  
+- GitHub Issues for tasks and suggestions  
+- Public roadmap and glossary  
+- Community calls and open research  
+- Submission space for datasets, use cases, and analysis
+
 ------------------------------------------------------------
 ⚙️ TECH STACK
 ------------------------------------------------------------
@@ -97,10 +109,12 @@ and globally curious minds.
 the-global-machine/
 ├── crawlers/             # Crawlee scraper logic  
 ├── src/feeds/            # GPT summarization + classification  
-├── streamlit_app/        # Interactive news & scenario interface  
-├── datasets/             # Public & processed datasets  
-├── notebooks/            # Jupyter notebooks for exploration  
-├── output/               # Generated scenarios, reports  
+├── src/scenarios/        # Scenario logic + prompt engine  
+├── src/bot/              # WorldWhisper Telegram/Web bot  
+├── streamlit_app/        # Interactive app  
+├── datasets/             # Raw + processed data  
+├── notebooks/            # Jupyter notebooks  
+├── output/               # Reports + scenarios  
 ├── requirements.txt  
 ├── ARCHITECTURE.md  
 └── README.txt
